@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180">
+<rect width="640" height="180" rx="18" fill="#06283f"/>
+<g transform="translate(42 24) scale(7)" shape-rendering="crispEdges">
+<path fill="#ffaf43" d="M2 3h14v1h1v5H1V4h1zM1 11h16v6H1z"/>
+<path fill="#8c4035" d="M3 4h12v4H3zM3 12h12v4H3z"/>
+<path fill="#ffdd5b" d="M1 10h16v2H1zM2 9h14v1H2zM5 8h8v1H5zM8 7h3v1H8zM7 12h4v3H7z"/>
+<path fill="#fff9a4" d="M4 6h1v1H4zM9 1h1v3H9zM8 2h3v1H8zM16 0h1v1h-1zM5 9h2v1H5zM11 8h1v1h-1z"/>
+</g>
+<g font-family="monospace" font-weight="bold"><text x="204" y="72" fill="#84fcd9" font-size="17" letter-spacing="3">ACHIEVEMENT UNLOCKED</text><text x="202" y="119" fill="#fff" font-size="39">Reef Explorer</text></g></svg>
