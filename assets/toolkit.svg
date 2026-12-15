@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="134" viewBox="0 0 1120 134">
+<title>Kushal's toolkit</title>
+<style>text{font-family:monospace;fill:#e7ebff;font-size:18px}.label{font-size:17px;font-weight:bold;letter-spacing:2px}</style>
+<g transform="translate(0 0)">
+<rect width="364" height="134" rx="16" fill="#11172e"/>
+<rect width="50" height="50" rx="10" x="18" y="20" fill="#72fadc" opacity=".12"/>
+<path transform="translate(29 25)" fill="#72fadc" fill-rule="evenodd" d="M4 0h20v4h4v32h-4v4H4v-4H0V4h4z M4 6v24h20V6z M12 32v4h4v-4z"/>
+<text class="label" x="85" y="39" style="fill:#72fadc">MOBILE</text>
+<text x="85" y="73">Flutter · Dart</text><text x="85" y="101">Riverpod · Bloc</text>
+</g>
+<g transform="translate(378 0)">
+<rect width="364" height="134" rx="16" fill="#11172e"/>
+<rect width="50" height="50" rx="10" x="18" y="20" fill="#ffab7f" opacity=".12"/>
+<path transform="translate(24 25)" fill="#ffab7f" fill-rule="evenodd" d="M0 2h38v34H0zM4 10v22h30V10zM8 14h4v4H8zM12 18h4v4h-4zM8 22h4v4H8zM18 24h10v3H18z"/>
+<text class="label" x="85" y="39" style="fill:#ffab7f">BACKEND</text>
+<text x="85" y="73">Python · FastAPI</text><text x="85" y="101">Firebase · Supabase</text>
+</g>
+<g transform="translate(756 0)">
+<rect width="364" height="134" rx="16" fill="#11172e"/>
+<rect width="50" height="50" rx="10" x="18" y="20" fill="#c1a5ff" opacity=".12"/>
+<path transform="translate(24 25)" fill="#c1a5ff" fill-rule="evenodd" d="M0 4h36v26H0zM4 8v18h28V8zM14 30h8v4h6v4H8v-4h6zM14 12h4v4h4v4h-4v4h-4z"/>
+<text class="label" x="85" y="39" style="fill:#c1a5ff">STUDIO</text>
+<text x="85" y="73">Figma · Git</text><text x="85" y="101">Android Studio · VS Code</text>
+</g>
+</svg>

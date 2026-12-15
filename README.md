@@ -1,45 +1,39 @@
 <p align="center">
-  <img src="./assets/reef.svg" width="100%" alt="Kushal Vadhar, Flutter developer. Five animated pixel fish swim through my GitHub contribution calendar. A starfish, a pearl and a treasure chest sit on the seabed." />
+  <img width="100%" src="./assets/banner.svg" alt="Kushal Vadhar · Flutter developer. A pixel cat watches the sunset over a neon city." />
 </p>
 
 <p align="center">
-  <strong>Reef Quest</strong> &nbsp; · &nbsp; Can you open the chest in three dives? &nbsp; <a href="https://github.com/KushalVadhar/KushalVadhar/blob/main/reef/dive.md"><strong>▶ Play</strong></a>
+  <a href="https://www.linkedin.com/in/kushal-vadhar-41078b20a"><b>LinkedIn</b></a>　 /　 <a href="https://x.com/kushalvadhar1"><b>X</b></a>　 /　 <a href="mailto:kushalvadhar@gmail.com"><b>Email me</b></a>　 /　 <a href="https://github.com/KushalVadhar/nexus-ai"><b>Nexus AI ↗</b></a>
 </p>
+
+### Hey, I'm Kushal 👋
+
+I've spent **2+ years** building Flutter apps with **10,000+ installs**. I love making complicated things feel simple on a small screen. Lately I've been working on a way to rewind an AI workflow and see exactly where the answer changed.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kushal-vadhar-41078b20a">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="https://x.com/kushalvadhar1">X</a> &nbsp; / &nbsp;
-  <a href="mailto:kushalvadhar@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/KushalVadhar/nexus-ai">Nexus AI</a>
+  <img src="./assets/toolkit.svg" width="100%" alt="Mobile: Flutter, Dart, Riverpod and Bloc. Backend: Python, FastAPI, Firebase and Supabase. Studio: Figma, Git, Android Studio and VS Code." />
 </p>
 
-## Hi, I'm Kushal 👋
+## 🕹️ Now building　·　[Nexus AI](https://github.com/KushalVadhar/nexus-ai)
 
-I'm a Flutter developer with **2+ years** of experience building production apps with **10,000+ installs**. I like the small details that make an app feel right, from a button that responds instantly to a screen that stays usable when the keyboard opens.
+What happens between pressing **Run** and getting an answer? Connect the steps on a canvas, follow the data, then pause and compare what went in with what came out.
 
-Right now I'm building tools that show people what happens inside an AI workflow.
+[![The Nexus AI editor shows the optimizer removing a repeated line of code.](https://raw.githubusercontent.com/KushalVadhar/nexus-ai/main/docs/screenshots/nexus-flow.png)](https://github.com/KushalVadhar/nexus-ai)
 
-## Featured project · [Nexus AI](https://github.com/KushalVadhar/nexus-ai)
+**[Explore the code ↗](https://github.com/KushalVadhar/nexus-ai)**　·　[Run the local demo](https://github.com/KushalVadhar/nexus-ai#run-locally)　·　[See the architecture](https://github.com/KushalVadhar/nexus-ai/blob/main/ARCHITECTURE.md)
 
-[![Nexus AI workflow editor showing a code review, the text before and after cleanup, and estimated token savings](https://raw.githubusercontent.com/KushalVadhar/nexus-ai/main/docs/screenshots/nexus-flow.png)](https://github.com/KushalVadhar/nexus-ai)
+## 🐟 Contribution arcade
 
-Nexus lets you connect steps on a canvas, watch a run, and rewind to see where the result changed. In the sample code review, you can spot a repeated line, see the optimizer remove it, and compare the two versions before the simulated review.
+Three fish, one rule. Eat the empty days and leave every contribution standing.
 
-**Flutter · Dart · FastAPI · SQLite** &nbsp; [Explore the code](https://github.com/KushalVadhar/nexus-ai) · [Try the local demo](https://github.com/KushalVadhar/nexus-ai#run-locally)
-
-## My toolkit
-
-| Area | Tools |
-| --- | --- |
-| Mobile & web | Flutter, Dart, HTML, CSS, JavaScript |
-| App architecture | Riverpod, Bloc, Clean Architecture |
-| Backend & data | Python, FastAPI, Firebase, Supabase, SQLite |
-| Design & development | Figma, Git, VS Code, Android Studio |
+![Reef Rush. Three pixel fish eat the empty squares on my public contribution calendar. Teal and green contribution days stay visible.](./assets/rush.svg)
 
 <details>
-<summary>🐠 How does the contribution reef work?</summary>
+<summary>How the arcade works</summary>
 
-Each tile represents a day on my public GitHub calendar. Brighter colors mean more activity. A [Python script](./tools/reef.py) draws the fish, coral and calendar as one SVG. A [scheduled workflow](./.github/workflows/reef.yml) refreshes the reef daily.
+Each column is one week. The fish clear the empty days in a 24-second loop. Brighter squares mean more activity. With reduced motion enabled, the calendar stays still.
 
-The treasure hunt is a tiny game made with Markdown links. [Start a dive](https://github.com/KushalVadhar/KushalVadhar/blob/main/reef/dive.md).
+I draw the [city](./tools/banner.py) and [game board](./tools/reef.py) with Python and SVG. [GitHub Actions](./.github/workflows/reef.yml) refreshes the calendar daily from my public activity.
+
+**Bonus level**　[Play the original three-dive treasure hunt](https://github.com/KushalVadhar/KushalVadhar/blob/main/reef/dive.md)
 </details>
