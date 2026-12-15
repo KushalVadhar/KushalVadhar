@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Night Shift · Kushal Vadhar</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#32245b,#090c20 70%);color:#e7eaff;font:16px/1.5 monospace}
+main{width:min(1120px,96vw)}h1{letter-spacing:.14em;font-size:clamp(22px,4vw,42px);margin:0}small{color:#7dfadc;letter-spacing:.12em}
+canvas{width:100%;display:block;border:1px solid #665098;border-radius:14px;touch-action:none;background:#10152e}button{background:#72f8da;color:#090c20;font:inherit;font-weight:bold;border:0;padding:10px 18px;border-radius:8px;cursor:pointer}
+nav{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}#reset{background:#302b55;color:white}p{color:#c3bde6}
+</style>
+<main>
+<small>KUSHAL VADHAR / CONTRIBUTION ARCADE</small>
+<h1>NIGHT SHIFT</h1>
+<p>Break the purple days. Green and blue contribution days bounce the ball back. Score 150 points before you lose three lives.</p>
+<canvas width="1120" height="416" aria-label="Night Shift brick game"></canvas>
+<nav><button id="play">Start</button><button id="reset">Restart</button><span id="status" role="status">Ready</span></nav>
+<p>Move with the arrow keys, mouse or touch. Press Space to play or pause. On a phone, turn sideways for a bigger board.</p>
+</main>
+<script>
+'use strict';
+/*ENGINE*/
+const calendar=/*CALENDAR*/;
+const canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d');
+const play=document.querySelector('#play'), statusText=document.querySelector('#status');
+let board, s, target, running=false, ended=false, tick=0, last=0, raf=0, left=false, right=false;
+function init(){
+  cancelAnimationFrame(raf);
+  board=makeBoard(calendar); s=reset(); target=s.paddle;
+  ended=running=left=right=false; tick=0;
+  play.textContent='Start'; statusText.textContent='Ready'; draw();
+}
+function toggle(){
+  if(ended)init();
+  cancelAnimationFrame(raf);
+  running=!running; last=performance.now();
+  play.textContent=running?'Pause':'Resume';
+  statusText.textContent=running?'Playing':'Paused';
+  if(running)raf=requestAnimationFrame(frame);
+}
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  ctx.font='bold 24px monospace'; ctx.fillStyle='#ffe7a1';
+  ctx.fillText('SCORE '+String(s.score).padStart(4,'0'),30,40);
+  ctx.fillStyle='#ff84a2';ctx.fillText('LIVES '+s.lives,956,40);
+  for(const b of board){
+    if(b.broken)continue;
+    ctx.fillStyle=colors[b.level];ctx.fillRect(b.x-8,b.y-8,16,16);
+  }
+  ctx.fillStyle='#ff87ab';ctx.fillRect(s.paddle-half,floor,half*2,12);
+  ctx.fillStyle='#fff5be';ctx.beginPath();ctx.arc(s.x,s.y,radius,0,Math.PI*2);ctx.fill();
+}
+function frame(now){
+  if(!running)return;
+  tick+=Math.min(50,now-last);last=now;
+  while(tick>=1000/120){
+    tick-=1000/120;
+    if(left||right)target=s.paddle+6*(right-left);
+    step(s,board,target);
+    if(!s.lives || s.score>=150 || board.every(b=>b.broken||b.level)){
+      running=false;ended=true;
+      statusText.textContent=(s.lives?'Stage clear!':'Game over')+' / '+s.score+' points';
+      play.textContent='Play again';break;
+    }
+  }
+  draw(); if(running)raf=requestAnimationFrame(frame);
+}
+play.onclick=toggle;document.querySelector('#reset').onclick=init;
+function aim(e){const r=canvas.getBoundingClientRect();target=(e.clientX-r.left)*W/r.width;}
+canvas.onpointermove=aim;
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);aim(e);if(!running)toggle();};
+for(const type of ['keydown','keyup'])addEventListener(type,e=>{
+  if(!['ArrowLeft','ArrowRight','Space'].includes(e.code))return;
+  e.preventDefault();
+  if(e.code.startsWith('Arrow') && type==='keyup')target=s.paddle;
+  if(e.code==='ArrowLeft')left=type==='keydown';
+  if(e.code==='ArrowRight')right=type==='keydown';
+  if(e.code==='Space' && type==='keydown' && !e.repeat)toggle();
+});
+addEventListener('blur',()=>{left=right=false;if(running)toggle();});
+init();
+</script></html>

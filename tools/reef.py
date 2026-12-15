@@ -1,5 +1,7 @@
 """Render the public contribution calendar as a self-contained pixel reef."""
 import os
+import json
+import subprocess
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
@@ -121,3 +123,8 @@ svg.extend(fish)
 add('</svg>')
 Path('assets').mkdir(exist_ok=True)
 Path('assets/rush.svg').write_text('\n'.join(svg)+'\n', encoding='utf8')
+
+# Feed the same public calendar to the game, keeping both boards in sync.
+subprocess.run(['node', 'tools/render.cjs'],
+               input=json.dumps([[c,r,v] for (c,r),v in cells.items()]),
+               text=True, check=True)
