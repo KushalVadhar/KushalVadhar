@@ -26,7 +26,7 @@ text{font-family:monospace;font-weight:bold;fill:#dfeaff;font-size:16px}
 <rect x="259" y="243" width="13" height="13" rx="2" fill="#35cabb"/>
 <rect x="276" y="243" width="13" height="13" rx="2" fill="#58f4bb"/>
 <rect x="293" y="243" width="13" height="13" rx="2" fill="#deff83"/>
-<text x="1076" y="256" text-anchor="end" style="fill:#9cb2d7">Dec 2025 / Dec 2026</text>
+<text x="1076" y="256" text-anchor="end" style="fill:#9cb2d7">Dec 2025 / Jan 2027</text>
 <style>@keyframes e0_0{0%,2.6300%{opacity:1}3.0000%,98%{opacity:0}100%{opacity:1}}</style>
 <rect x="61.490566037735846" y="84" width="10" height="10" rx="2" fill="#51658e" class="loop" style="animation-name:e0_0"/>
 <style>@keyframes e0_1{0%,3.1849%{opacity:1}3.5549%,98%{opacity:0}100%{opacity:1}}</style>
@@ -652,6 +652,8 @@ text{font-family:monospace;font-weight:bold;fill:#dfeaff;font-size:16px}
 <style>@keyframes e5_50{0%,44.7596%{opacity:1}45.1296%,98%{opacity:0}100%{opacity:1}}</style>
 <rect x="1010.5471698113208" y="179" width="10" height="10" rx="2" fill="#51658e" class="loop" style="animation-name:e5_50"/>
 <rect x="1027.5283018867924" y="177" width="14" height="14" rx="3" fill="#deff83"/>
+<style>@keyframes e5_52{0%,46.4448%{opacity:1}46.8148%,98%{opacity:0}100%{opacity:1}}</style>
+<rect x="1048.5094339622642" y="179" width="10" height="10" rx="2" fill="#51658e" class="loop" style="animation-name:e5_52"/>
 <style>@keyframes e6_51{0%,50.6578%{opacity:1}51.0278%,98%{opacity:0}100%{opacity:1}}</style>
 <rect x="1029.5283018867924" y="198" width="10" height="10" rx="2" fill="#51658e" class="loop" style="animation-name:e6_51"/>
 <style>@keyframes e6_50{0%,51.5004%{opacity:1}51.8704%,98%{opacity:0}100%{opacity:1}}</style>
